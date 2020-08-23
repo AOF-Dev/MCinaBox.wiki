@@ -1,1 +1,1 @@
-Mcinabox - A Minecraft Java
+Mcinabox - A Minecraft Java Edition Luncher 
