@@ -1,1 +1,1 @@
-Mcinabox - A Minecraft Java Edition Luncher 
+Mcinabox - A Minecraft Java Edition Launcher on Android
