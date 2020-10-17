@@ -5,7 +5,7 @@ All pages [Home][Guide]Mcinabox-一款运行在手机上的minecraft java版启�
 ◆需求储存:500MB+
 ◆开发者:longjunyu (MCinaBox ljy122@qq.com)and all project contributors
 ◆注意:高版本minecraft可能存在一些问题如视角无法移动
-◆github开源地址:https://github.com/longjunyu2/MCinaBox，修改时请遵守GPL V3
+◆github开源地址:https://github.com/longjunyu2/MCinaBox，修改时请遵守GPL V3及附加条款
 ◆下载链接
 ◆我们的QQ群聊:835669067
 ◆bug反馈:如有错误请将/storage/emulated/0/MCinaBox/BoatApp/中的文件发至github:https://github.com/longjunyu2/MCinaBox
